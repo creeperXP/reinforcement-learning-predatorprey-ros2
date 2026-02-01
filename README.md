@@ -1,4 +1,4 @@
-# Predator–Prey RL with Turtlesim
+# Predator–Prey Reinforcement Learning with Turtlesim & Tkinter Visualization
 
 A ROS 2 reinforcement learning environment where **predators** (red turtles) learn to chase and catch **prey** (blue turtles), and prey learn to flee. Uses shared Q-learning: all predators share one Q-table and all prey share another, so agents of the same type learn from each other’s experience.
 
